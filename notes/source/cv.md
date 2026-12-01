@@ -1,12 +1,12 @@
-# C.V. — Alfredo Effendy (transcribed from `static/files/alfredo-effendy-cv.pdf`, dated October 2026)
+# C.V. — Alfredo Effendy (transcribed from `static/files/alfredo-effendy-cv.pdf`, dated November 2026)
 
-Transcribed from the October 2026 PDF (its text can be extracted). This file is the authoritative source for any
+Transcribed from the November 2026 PDF (its text can be extracted). This file is the authoritative source for any
 page that states facts about the author. Do not add facts that are not here or in the job market
 paper; where a page needs more (e.g. course content), it must come from a cited public source.
 
 ## Header
 - Name: Alfredo Effendy
-- Date on C.V.: October 2026
+- Date on C.V.: November 2026
 - Department of Economics, University of Washington, 319C Savery Hall, Chelan Ln, Seattle, WA 98195
 - Email: aeffendy@uw.edu
 - Phone: listed on the PDF — **do not republish on web pages** (the PDF download carries it)
@@ -23,7 +23,7 @@ paper; where a page needs more (e.g. course content), it must come from a cited 
 | 2018 | B.A., Quantitative Economics, University of California - Irvine |
 | 2018 | B.S., Chemical Engineering, University of California - Irvine |
 
-(The October 2026 C.V. no longer lists the honors notes that earlier versions had.)
+(The October and November 2026 C.V.s no longer list the honors notes that earlier versions had.)
 
 ## Working Papers
 **When Yield Curves Invert Together: Currency Crash Risk** (Job Market Paper). The paper itself (October 27, 2026;
@@ -37,23 +37,27 @@ slowing growth expectations versus inflation-fighting monetary policies. The lat
 environment, which provides a higher compensation for the carry trade crash risk."
 
 ## Selected Work in Progress
-In the C.V.'s order; descriptions verbatim.
-- **Cross-Asset Inversion Clocks.** "I study whether information signaled by yield curve inversions unfolds in a
-  systematic sequence across financial markets and the economy. Comparing isolated inversions with cross-country clusters
-  of inversions, I use the time since inversion to examine the order and timing of movements in equity, commodity, and
-  credit markets, alongside changes in economic activity and inflation."
-- **Maintaining Carry Structure in Machine Learning Carry Trade.** "Machine learning approaches to carry trades tend to
-  prioritize return prediction at the expense of the strategy’s defining structure: long high-interest-rate currencies and
-  short low-interest-rate currencies. This makes it unclear whether performance gains improve the carry trade or reflect a
-  different currency strategy. I address this issue by imposing the carry structure while using time series machine
-  learning models to capture carry trade crashes."
+In the C.V.'s order; descriptions verbatim (November 2026).
+- **The Inversion Clock: Global Risk and International Capital Allocation** (the C.V. notes "*Draft coming*"). "I study
+  how yield curve inversions differ between emerging markets and advanced economies. When an emerging market’s curve
+  inverts, foreign purchases of its government bonds are lower, its currency and equities weaken, and imports decline. In
+  an advanced economy, it only causes the unemployment to rise. When several advanced economies invert together, foreign
+  investors buy less of their bonds, and global equities, credit, and currency markets weaken."
+- **Maintaining Carry Structure in Machine Learning for Predicting Carry Trade Crashes.** "Machine learning approaches to
+  carry trade tend to prioritize return prediction at the expense of the strategy’s structure: long high-interest-rate
+  currencies and short low-interest-rate currencies. This makes it unclear whether performance gains improve the carry
+  trade or reflect a different strategy. I address this issue by imposing the carry structure while machine learning
+  models to capture carry trade crashes." (Verbatim; the C.V. reads "while machine learning models", without "using".)
+
+(The October 2026 C.V. listed "Cross-Asset Inversion Clocks" and "Maintaining Carry Structure in Machine Learning Carry
+Trade"; the November 2026 C.V. replaces both.)
 
 ## Fellowships and Awards
 - 2021 — George and Pearl Corkery Scholarship
 - 2018 — Order of Merit Awards
 
 ## Teaching
-The October 2026 C.V. lists course names by unit, without codes or years:
+The November 2026 C.V. (like October's) lists course names by unit, without codes or years:
 - Instructor of Record — School of Business, UW Bothell: Introduction to Macroeconomics. Foster School of Business:
   Introduction to Statistical Methods. Department of Economics: Intermediate Macroeconomics, Introduction to
   Microeconomics.
@@ -103,7 +107,7 @@ Fall 2019. ACMS 30010: Spring 2019. ACMS 20620: Spring 2019. ACMS 30530: Fall 20
 Asset Pricing, Risk Management, and Big Data Analysis. I am on the 2026–2027 academic job market."
 
 ## Professional Service
-- 2026 — Graduate Staff Assistant, Department of Economics (author-provided 2026-10-01; **not in the October 2026 PDF**)
+- 2026 — Graduate Staff Assistant, Department of Economics (author-provided 2026-10-01; **not in the October or November 2026 PDF**)
 - 2024–2026 — Macroeconomics and International Trade Seminar and Brownbag Organizer
 - 2022–2024 — **President**, Graduate Student Committee, Department of Economics
 - 2023 — Graduate Student Referee for Assistant Teaching Professor Search Committee

@@ -34,15 +34,18 @@ describe('research page', () => {
     );
   });
 
-  it('lists the work in progress in the October 2026 C.V.\'s order and wording', () => {
+  it('lists the work in progress in the November 2026 C.V.\'s order and wording', () => {
     expect(html).toContain('<h2>Work in Progress</h2>');
-    const cross = words.indexOf('Cross-Asset Inversion Clocks');
-    const carry = words.indexOf('Maintaining Carry Structure in Machine Learning Carry Trade');
-    expect(cross).toBeGreaterThan(0);
-    expect(carry).toBeGreaterThan(cross);
-    expect(words).toContain('I study whether information signaled by yield curve inversions unfolds in a systematic sequence across financial markets and the economy.');
-    expect(words).toContain('I address this issue by imposing the carry structure while using time series machine learning models to capture carry trade crashes.');
-    expect(words).not.toContain('This paper is utilizing');
+    const clock = words.indexOf('The Inversion Clock: Global Risk and International Capital Allocation (Draft coming)');
+    const carry = words.indexOf('Maintaining Carry Structure in Machine Learning for Predicting Carry Trade Crashes');
+    expect(clock).toBeGreaterThan(0);
+    expect(carry).toBeGreaterThan(clock);
+    expect(words).toContain('I study how yield curve inversions differ between emerging markets and advanced economies.');
+    expect(words).toContain('When several advanced economies invert together, foreign investors buy less of their bonds, and global equities, credit, and currency markets weaken.');
+    expect(words).toContain('This makes it unclear whether performance gains improve the carry trade or reflect a different strategy.');
+    expect(words).toContain('I address this issue by imposing the carry structure while machine learning models to capture carry trade crashes.');
+    // The October titles are gone.
+    expect(words).not.toMatch(/Cross-Asset Inversion Clocks|Machine Learning Carry Trade/);
   });
 
   it('has no summary article, figures or interactive', () => {
@@ -63,7 +66,7 @@ describe('C.V. page', () => {
     expect(headings).toEqual(['Education', 'Fellowships and Awards', 'Professional Service', 'Non-Academic Employment', 'References']);
   });
 
-  it('lists education as the October 2026 C.V. does, without the honors notes', () => {
+  it('lists education as the November 2026 C.V. does, without the honors notes', () => {
     expect(words).toContain('B.S., Mathematics, University of California, Irvine');
     expect(words).not.toMatch(/Honors in/);
   });

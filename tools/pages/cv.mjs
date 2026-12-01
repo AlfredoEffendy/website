@@ -1,7 +1,7 @@
 // C.V. (cv/index.html): a link to the PDF (it opens in the browser, as on the home page), then only the
 // parts of the C.V. no other page shows (education, awards, service, employment, references); research
 // and teaching have their own pages. Every fact comes from notes/source/cv.md (transcribed from the
-// October 2026 PDF). Kept off the page on purpose: the phone number and the referees' email addresses
+// November 2026 PDF). Kept off the page on purpose: the phone number and the referees' email addresses
 // (both are in the PDF).
 import { ROUTES } from '../shell.mjs';
 
@@ -26,7 +26,7 @@ const AWARDS = [
   ['2018', 'Order of Merit Awards'],
 ];
 const SERVICE = [
-  ['2026', 'Graduate Staff Assistant, Department of Economics'], // author-provided, 2026-10-01 (not yet in the PDF)
+  ['2026', 'Graduate Staff Assistant, Department of Economics'], // author-provided, 2026-10-01 (not in the October or November 2026 PDF)
   ['2024–2026', 'Macroeconomics and International Trade Seminar and Brownbag Organizer'],
   ['2022–2024', '<b>President</b>, Graduate Student Committee, Department of Economics'],
   ['2023', 'Graduate Student Referee for Assistant Teaching Professor Search Committee'],

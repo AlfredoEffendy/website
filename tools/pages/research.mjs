@@ -6,15 +6,18 @@ import { AUTHOR } from '../shell.mjs';
 
 const PDF = 'files/when-yield-curves-invert-together.pdf';
 
-/** Work in progress: title and the C.V.'s description, verbatim, in the C.V.'s order (October 2026). */
+/** Work in progress: title, the C.V.'s description (verbatim) and its note, if any, in the C.V.'s order (November 2026). */
 const IN_PROGRESS = [
-  ['Cross-Asset Inversion Clocks',
-    'I study whether information signaled by yield curve inversions unfolds in a systematic sequence across financial markets and the economy. ' +
-    'Comparing isolated inversions with cross-country clusters of inversions, I use the time since inversion to examine the order and timing of movements in equity, commodity, and credit markets, alongside changes in economic activity and inflation.'],
-  ['Maintaining Carry Structure in Machine Learning Carry Trade',
-    'Machine learning approaches to carry trades tend to prioritize return prediction at the expense of the strategy’s defining structure: long high-interest-rate currencies and short low-interest-rate currencies. ' +
-    'This makes it unclear whether performance gains improve the carry trade or reflect a different currency strategy. ' +
-    'I address this issue by imposing the carry structure while using time series machine learning models to capture carry trade crashes.'],
+  ['The Inversion Clock: Global Risk and International Capital Allocation',
+    'I study how yield curve inversions differ between emerging markets and advanced economies. ' +
+    'When an emerging market’s curve inverts, foreign purchases of its government bonds are lower, its currency and equities weaken, and imports decline. ' +
+    'In an advanced economy, it only causes the unemployment to rise. ' +
+    'When several advanced economies invert together, foreign investors buy less of their bonds, and global equities, credit, and currency markets weaken.',
+    'Draft coming'],
+  ['Maintaining Carry Structure in Machine Learning for Predicting Carry Trade Crashes',
+    'Machine learning approaches to carry trade tend to prioritize return prediction at the expense of the strategy’s structure: long high-interest-rate currencies and short low-interest-rate currencies. ' +
+    'This makes it unclear whether performance gains improve the carry trade or reflect a different strategy. ' +
+    'I address this issue by imposing the carry structure while machine learning models to capture carry trade crashes.'],
 ];
 
 const PAPER = {
@@ -39,8 +42,8 @@ export const pages = [
 <p class="r-abstract">${PAPER.abstract}</p>
 </article>
 <h2>Work in Progress</h2>
-${IN_PROGRESS.map(([title, description]) => `<article class="r-paper">
-<h3>${title}</h3>
+${IN_PROGRESS.map(([title, description, note]) => `<article class="r-paper">
+<h3>${title}${note ? ` <span class="r-tag">(${note})</span>` : ''}</h3>
 <p class="r-abstract">${description}</p>
 </article>`).join('\n')}
 </main>`,
