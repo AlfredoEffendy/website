@@ -13,7 +13,7 @@ const body = (root) => `<main id="main" class="page home">
 <div class="h-grid">
 <div class="h-text">
 <p>I am an Economics Ph.D. candidate at the University of Washington.</p>
-<p>My research interests are in International Finance, Asset Pricing, Risk Management, and Big Data Analysis.</p>
+<p>My research interests are in International Finance, Asset Pricing, Macro-Finance, Risk Management, and Big Data Analysis.</p>
 <p class="h-market">I am on the 2026–2027 academic job market.</p>
 <p><a href="${root}${CV_PDF}" type="application/pdf">C.V. (PDF)</a> · <a href="${root}${JMP_PDF}" type="application/pdf">Job market paper (PDF)</a></p>
 <h2>Contact</h2>

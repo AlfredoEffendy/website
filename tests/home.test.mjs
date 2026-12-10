@@ -36,7 +36,7 @@ describe('home page', () => {
     expect(html).toContain('<h1>Alfredo Effendy</h1>');
     const words = text(html);
     expect(words).toContain('I am an Economics Ph.D. candidate at the University of Washington.');
-    expect(words).toContain('My research interests are in International Finance, Asset Pricing, Risk Management, and Big Data Analysis.');
+    expect(words).toContain('My research interests are in International Finance, Asset Pricing, Macro-Finance, Risk Management, and Big Data Analysis.');
     expect(words).toContain('I am on the 2026–2027 academic job market.');
     // The menu already links Teaching and Stats Engine; the home page does not repeat them.
     expect(words).not.toMatch(/Teaching page|Stats Engine/);

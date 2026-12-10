@@ -110,7 +110,8 @@ Fall 2019. ACMS 30010: Spring 2019. ACMS 20620: Spring 2019. ACMS 30530: Fall 20
 
 ## Home page wording (author-provided: Google Site, read 2026-10-01; "Economic" corrected to "Economics")
 "I am an Economics Ph.D. candidate at the University of Washington. My research interests are in International Finance,
-Asset Pricing, Risk Management, and Big Data Analysis. I am on the 2026–2027 academic job market."
+Asset Pricing, Macro-Finance, Risk Management, and Big Data Analysis. I am on the 2026–2027 academic job market."
+(Macro-Finance added at the author's request, 2026-12-10, in the C.V.'s field order.)
 
 ## Professional Service
 - 2026 — Graduate Staff Assistant, Department of Economics (author-provided 2026-10-01; **not in the October or November 2026 PDF**)
