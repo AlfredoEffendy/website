@@ -21,12 +21,17 @@ const UNITS = {
   acms: 'University of Notre Dame, Department of Applied and Computational Mathematics and Statistics',
 };
 
-/** Instructor of record, in the C.V.'s order (most recent first). Course modules add the detail. */
+/**
+ * Instructor of record, in the C.V.'s order. Course modules add the detail. `scheduled`: a course the
+ * C.V. lists as scheduled, shown with its quarter until it has been taught.
+ */
 const SOLO = [
   { slug: 'bbus-221', code: 'B BUS 221', title: 'Introduction Macroeconomics', unitKey: 'bothell' },
   { slug: 'qmeth-201', code: 'QMETH 201', title: 'Introduction to Statistical Methods', unitKey: 'foster' },
   { slug: 'econ-301', code: 'ECON 301', title: 'Intermediate Macroeconomics', unitKey: 'econ' },
   { slug: 'econ-200', code: 'ECON 200', title: 'Introduction to Microeconomics', unitKey: 'econ' },
+  // The C.V. says "Computational Finance"; ECON 424 is the one Economics course of that name in the UW catalogue.
+  { slug: 'econ-424', code: 'ECON 424', title: 'Computational Finance and Financial Econometrics', unitKey: 'econ', scheduled: 'Spring 2027' },
 ];
 
 /** Teaching assistant, grouped as on the Google Site; quarters oldest first. */
@@ -210,7 +215,7 @@ ${courses
   .map((c) => {
     const name = `${c.code}: ${c.title}`;
     const link = c.page ? `<a href="${root}${route(c.slug)}">${name}</a>` : name;
-    const q = quarters(c.slug, root);
+    const q = quarters(c.slug, root) || (c.scheduled ? `Scheduled for ${c.scheduled}` : '');
     return `<li>${link}${q ? `<br>${q}` : ''}</li>`;
   })
   .join('\n')}

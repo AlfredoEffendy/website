@@ -60,7 +60,8 @@ Trade"; the November 2026 C.V. replaces both.)
 The November 2026 C.V. (like October's) lists course names by unit, without codes or years:
 - Instructor of Record — School of Business, UW Bothell: Introduction to Macroeconomics. Foster School of Business:
   Introduction to Statistical Methods. Department of Economics: Intermediate Macroeconomics, Introduction to
-  Microeconomics.
+  Microeconomics, Computational Finance (*Scheduled for Spring 2027*; added in the revised November 2026 C.V. the
+  author sent on 2026-12-10).
 - Teaching Assistant — Foster School of Business: Master’s Level Probability and Statistics, Introduction to Statistical
   Methods. Department of Statistics: Elements of Statistical Methods. Department of Economics: Introduction to
   Macroeconomics, Global Health Economics. ACMS Department, University of Notre Dame: Projects in Actuarial Science,
@@ -79,6 +80,11 @@ The codes, years and quarters the site shows come from the earlier C.V.s and the
 
 Quarters confirmed by the author (2026-10-01): B BUS 221 was taught in **Winter and Spring 2026**. The other quarters
 are on the public UW Time Schedule (QMETH 201 A Summer 2025, ECON 301 C Winter 2025, ECON 200 B Summer 2024).
+
+Scheduled (revised November 2026 C.V.): Computational Finance, Spring 2027, Department of Economics. The site shows it
+as **ECON 424: Computational Finance and Financial Econometrics**, the only Economics course of that name in the UW
+catalogue (https://www.washington.edu/students/crscat/econ.html, read 2026-12-10). The Spring 2027 Time Schedule was not
+yet published then. The code is from the catalogue, not the C.V.: correct it here if the author says otherwise.
 
 ### Teaching assistant (codes and years from the September 2026 C.V.; "Master’s Level Probability and Statistics" = SCM 501 and BUS AN 510)
 | Years | Course | Unit |

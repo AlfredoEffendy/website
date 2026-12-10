@@ -36,6 +36,14 @@ describe('teaching overview', () => {
     expect(words).toContain('ECON 200: Introduction to Microeconomics Summer 2024 (Syllabus)');
   });
 
+  it('lists the scheduled Spring 2027 course last under Economics, as the C.V. does, without a page yet', () => {
+    expect(words).toContain('ECON 424: Computational Finance and Financial Econometrics Scheduled for Spring 2027');
+    expect(html.indexOf('ECON 424')).toBeGreaterThan(html.indexOf('ECON 200: Introduction to Microeconomics'));
+    expect(html.indexOf('ECON 424')).toBeLessThan(html.indexOf('<h2>Teaching Assistant</h2>'));
+    expect(html).not.toContain('teaching/econ-424/');
+    expect(all.map((p) => p.path)).not.toContain('teaching/econ-424/index.html');
+  });
+
   it('lists every teaching-assistant course with its quarters, oldest first', () => {
     for (const line of [
       'BUS AN 510: Probability and Statistics Summer 2025, Summer 2026',
